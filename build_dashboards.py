@@ -169,16 +169,24 @@ UNLIC = {"Unlicensed- Active Seller", "Unlicensed Broker"}
 
 
 def license_cat(lt):
-    """Public categories used on the licensee, breeder, and broker dashboards."""
+    """Public categories used on the licensee, breeder, and broker dashboards.
+
+    Matches on how an option name starts, so renaming an option to something
+    like "State Licensed Broker / Dealer" or "Unlicensed Broker / Dealer"
+    keeps working.
+    """
+    if not lt:
+        return None
+    low = lt.lower()
     if lt in ACTIVE:
         return "active"
-    if lt and (lt.startswith("Cancelled USDA") or lt in CUSDA):
+    if lt.startswith("Cancelled USDA") or lt in CUSDA:
         return "cusda"
-    if lt == "State Licensed":
-        return "state"
-    if lt in CSTATE:
+    if lt in CSTATE or low.startswith("cancelled state") or low.startswith("state license revoked"):
         return "cstate"
-    if lt in UNLIC:
+    if low.startswith("state licensed"):
+        return "state"
+    if lt in UNLIC or (low.startswith("unlicensed") and "no longer" not in low):
         return "unlic"
     return None
 
@@ -337,24 +345,48 @@ def build_online(P, sites, cases):
 
 
 def build_audit(cases):
+    """Profiles under review in the Case Builder base.
+
+    GoodDog profiles now live in Case Builder too, so they are counted from
+    there (marketplace "Good Dog") and kept separate from Puppies.com and AKC
+    so nothing is counted twice. The GoodDog warning-sign figures (delivery,
+    transport, breeding females) still come from the audit spreadsheet
+    snapshot in static/gooddog_summary.json.
+    """
     gd = json.load(open(os.path.join(STATIC_DIR, "gooddog_summary.json")))
-    cb_states = collections.Counter()
+    gd_states, other_states = collections.Counter(), collections.Counter()
     markets = collections.Counter()
-    xplat = 0
+    n_gd = n_other = xplat = 0
     for r in cases:
         f = r["f"]
         st = sel(f.get(CB["state"]))
-        cb_states[US_STATES.get(st, st)] += 1
-        for m in multi(f.get(CB["markets"])):
+        st = US_STATES.get(st, st)
+        ms = multi(f.get(CB["markets"]))
+        for m in ms:
             markets[m] += 1
+        if "Good Dog" in ms:
+            n_gd += 1
+            gd_states[st] += 1
+        else:
+            n_other += 1
+            other_states[st] += 1
         xplat += bool(f.get(CB["xplat"]))
+    use_live_gd = n_gd > 0
     states = []
     for s in gd["states"]:
         row = dict(s)
-        row["cb"] = cb_states.get(s["st"], 0)
+        if use_live_gd:
+            row["gd"] = gd_states.get(s["st"], 0)
+        row["cb"] = other_states.get(s["st"], 0)
         states.append(row)
-    return dict(gd=dict(total=gd["total"], deliv=gd["deliv"], third=gd["third"], both=gd["both"], stth=gd["stth"]),
-                cb=dict(total=len(cases), puppies=markets.get("Puppies.com", 0), akc=markets.get("AKC Marketplace", 0),
+    total_gd = n_gd if use_live_gd else gd["total"]
+    # The dashboard shows delivery and third-party transport as a percentage of
+    # gd.total. Those shares come from the spreadsheet, so scale them to the
+    # live total to keep the percentages equal to the spreadsheet's.
+    scale = total_gd / gd["total"] if gd["total"] else 1
+    return dict(gd=dict(total=total_gd, deliv=round(gd["deliv"] * scale), third=round(gd["third"] * scale),
+                        both=gd["both"], stth=gd["stth"], snapshotTotal=gd["total"]),
+                cb=dict(total=n_other, puppies=markets.get("Puppies.com", 0), akc=markets.get("AKC Marketplace", 0),
                         xplat=xplat), states=states)
 
 
