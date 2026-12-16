@@ -1,0 +1,46 @@
+name: "State pages: publish"
+# Run by hand after reading the monthly report. Rebuilds from Airtable right now and saves the
+# finished pages to docs/state-pages/, which the [bob_state_page] shortcode on the website reads.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type "publish" to update the live state pages'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: state-pages-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ github.event.inputs.confirm == 'publish' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install rapidfuzz==3.9.7
+      - name: Pull Airtable
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python state_pages/fetch_airtable.py raw
+      - name: Rebuild pages
+        run: python state_pages/job.py raw out --site docs/state-pages
+      - name: Publish
+        run: |
+          cp out/published_stats.json state_pages/last_published_stats.json
+          git config user.name "bob-dashboard-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/state-pages state_pages/last_published_stats.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Publish state pages $(date +%F)"
+            git push
+          fi

@@ -68,6 +68,12 @@ A failed run never breaks the website. The dashboards keep showing the last good
 
 ---
 
+## State hub pages
+
+The 50 "Dog breeders in [State]" pages are built here too, on a monthly schedule with a review step before anything goes live. See [`state_pages/README.md`](state_pages/README.md).
+
+---
+
 ## Files
 
 - `build_dashboards.py`: the script.
