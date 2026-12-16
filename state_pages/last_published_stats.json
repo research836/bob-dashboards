@@ -1,0 +1,2402 @@
+{
+ "Alabama": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 5,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   7,
+   2
+  ],
+  "online": 1385,
+  "unlic": 1385,
+  "need_usda": 68,
+  "need_state": 0,
+  "insptot": 23,
+  "chart": [
+   [
+    4,
+    0
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 1103,
+  "cb": 322
+ },
+ "Alaska": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   0,
+   0
+  ],
+  "online": 180,
+  "unlic": 180,
+  "need_usda": 6,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 164,
+  "cb": 20
+ },
+ "Arizona": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   21,
+   17
+  ],
+  "online": 1663,
+  "unlic": 1663,
+  "need_usda": 78,
+  "need_state": 0,
+  "insptot": 1,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 1370,
+  "cb": 341
+ },
+ "Arkansas": {
+  "usda": 61,
+  "stateonly": 0,
+  "lic": 61,
+  "canc": 86,
+  "still": 0,
+  "ps": [
+   52,
+   6
+  ],
+  "stores": [
+   9,
+   5
+  ],
+  "online": 1047,
+  "unlic": 1034,
+  "need_usda": 48,
+  "need_state": 0,
+  "insptot": 683,
+  "chart": [
+   [
+    131,
+    6
+   ],
+   [
+    144,
+    17
+   ],
+   [
+    134,
+    14
+   ],
+   [
+    119,
+    8
+   ],
+   [
+    68,
+    2
+   ],
+   [
+    59,
+    0
+   ]
+  ],
+  "gd": 826,
+  "cb": 255
+ },
+ "California": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   2,
+   0
+  ],
+  "online": 5674,
+  "unlic": 5674,
+  "need_usda": 188,
+  "need_state": 0,
+  "insptot": 33,
+  "chart": [
+   [
+    3,
+    0
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 4429,
+  "cb": 1428
+ },
+ "Colorado": {
+  "usda": 0,
+  "stateonly": 168,
+  "lic": 168,
+  "canc": 10,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   8,
+   5
+  ],
+  "online": 1397,
+  "unlic": 1287,
+  "need_usda": 27,
+  "need_state": 731,
+  "insptot": 28,
+  "chart": [
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "gd": 1093,
+  "cb": 342
+ },
+ "Connecticut": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 2,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   14,
+   12
+  ],
+  "online": 444,
+  "unlic": 444,
+  "need_usda": 12,
+  "need_state": 118,
+  "insptot": 16,
+  "chart": [
+   [
+    3,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "gd": 374,
+  "cb": 86
+ },
+ "Delaware": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   1,
+   0
+  ],
+  "stores": [
+   5,
+   2
+  ],
+  "online": 111,
+  "unlic": 111,
+  "need_usda": 2,
+  "need_state": 0,
+  "insptot": 10,
+  "chart": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 86,
+  "cb": 28
+ },
+ "Florida": {
+  "usda": 7,
+  "stateonly": 0,
+  "lic": 7,
+  "canc": 13,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   97,
+   76
+  ],
+  "online": 4618,
+  "unlic": 4618,
+  "need_usda": 200,
+  "need_state": 0,
+  "insptot": 104,
+  "chart": [
+   [
+    8,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    16,
+    4
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    16,
+    3
+   ]
+  ],
+  "gd": 3660,
+  "cb": 1111
+ },
+ "Georgia": {
+  "usda": 1,
+  "stateonly": 411,
+  "lic": 412,
+  "canc": 6,
+  "still": 4,
+  "ps": [
+   1,
+   0
+  ],
+  "stores": [
+   22,
+   11
+  ],
+  "online": 2497,
+  "unlic": 2274,
+  "need_usda": 63,
+  "need_state": 638,
+  "insptot": 7,
+  "chart": [
+   [
+    3,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "gd": 1922,
+  "cb": 653
+ },
+ "Hawaii": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   3,
+   0
+  ],
+  "online": 131,
+  "unlic": 131,
+  "need_usda": 4,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 116,
+  "cb": 16
+ },
+ "Idaho": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   8,
+   2
+  ],
+  "online": 951,
+  "unlic": 951,
+  "need_usda": 54,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 862,
+  "cb": 104
+ },
+ "Illinois": {
+  "usda": 36,
+  "stateonly": 156,
+  "lic": 192,
+  "canc": 53,
+  "still": 17,
+  "ps": [
+   24,
+   3
+  ],
+  "stores": [
+   6,
+   5
+  ],
+  "online": 1556,
+  "unlic": 1461,
+  "need_usda": 42,
+  "need_state": 50,
+  "insptot": 350,
+  "chart": [
+   [
+    77,
+    8
+   ],
+   [
+    56,
+    5
+   ],
+   [
+    49,
+    6
+   ],
+   [
+    58,
+    10
+   ],
+   [
+    63,
+    4
+   ],
+   [
+    40,
+    2
+   ]
+  ],
+  "gd": 1131,
+  "cb": 469
+ },
+ "Indiana": {
+  "usda": 359,
+  "stateonly": 41,
+  "lic": 400,
+  "canc": 247,
+  "still": 19,
+  "ps": [
+   406,
+   41
+  ],
+  "stores": [
+   28,
+   8
+  ],
+  "online": 1742,
+  "unlic": 1614,
+  "need_usda": 62,
+  "need_state": 2,
+  "insptot": 2674,
+  "chart": [
+   [
+    387,
+    14
+   ],
+   [
+    443,
+    20
+   ],
+   [
+    330,
+    21
+   ],
+   [
+    662,
+    33
+   ],
+   [
+    394,
+    24
+   ],
+   [
+    392,
+    35
+   ]
+  ],
+  "gd": 1224,
+  "cb": 571
+ },
+ "Iowa": {
+  "usda": 138,
+  "stateonly": 248,
+  "lic": 386,
+  "canc": 173,
+  "still": 25,
+  "ps": [
+   127,
+   40
+  ],
+  "stores": [
+   4,
+   3
+  ],
+  "online": 808,
+  "unlic": 665,
+  "need_usda": 15,
+  "need_state": 51,
+  "insptot": 1588,
+  "chart": [
+   [
+    227,
+    42
+   ],
+   [
+    341,
+    76
+   ],
+   [
+    262,
+    59
+   ],
+   [
+    272,
+    28
+   ],
+   [
+    216,
+    5
+   ],
+   [
+    156,
+    9
+   ]
+  ],
+  "gd": 603,
+  "cb": 226
+ },
+ "Kansas": {
+  "usda": 71,
+  "stateonly": 106,
+  "lic": 177,
+  "canc": 79,
+  "still": 13,
+  "ps": [
+   48,
+   31
+  ],
+  "stores": [
+   13,
+   8
+  ],
+  "online": 681,
+  "unlic": 601,
+  "need_usda": 14,
+  "need_state": 100,
+  "insptot": 865,
+  "chart": [
+   [
+    162,
+    6
+   ],
+   [
+    184,
+    13
+   ],
+   [
+    159,
+    23
+   ],
+   [
+    124,
+    15
+   ],
+   [
+    112,
+    5
+   ],
+   [
+    85,
+    10
+   ]
+  ],
+  "gd": 514,
+  "cb": 187
+ },
+ "Kentucky": {
+  "usda": 7,
+  "stateonly": 0,
+  "lic": 7,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   4,
+   0
+  ],
+  "stores": [
+   8,
+   3
+  ],
+  "online": 1402,
+  "unlic": 1400,
+  "need_usda": 74,
+  "need_state": 0,
+  "insptot": 34,
+  "chart": [
+   [
+    4,
+    0
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    11,
+    2
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "gd": 1095,
+  "cb": 339
+ },
+ "Louisiana": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 8,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   8,
+   0
+  ],
+  "online": 810,
+  "unlic": 810,
+  "need_usda": 28,
+  "need_state": 0,
+  "insptot": 25,
+  "chart": [
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 673,
+  "cb": 148
+ },
+ "Maine": {
+  "usda": 0,
+  "stateonly": 3,
+  "lic": 3,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   1,
+   0
+  ],
+  "stores": [
+   3,
+   1
+  ],
+  "online": 304,
+  "unlic": 303,
+  "need_usda": 10,
+  "need_state": 23,
+  "insptot": 1,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 268,
+  "cb": 39
+ },
+ "Maryland": {
+  "usda": 2,
+  "stateonly": 0,
+  "lic": 2,
+  "canc": 3,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   0,
+   0
+  ],
+  "online": 751,
+  "unlic": 751,
+  "need_usda": 26,
+  "need_state": 0,
+  "insptot": 21,
+  "chart": [
+   [
+    4,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "gd": 603,
+  "cb": 172
+ },
+ "Massachusetts": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   7,
+   2
+  ],
+  "online": 577,
+  "unlic": 577,
+  "need_usda": 18,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 461,
+  "cb": 126
+ },
+ "Michigan": {
+  "usda": 15,
+  "stateonly": 0,
+  "lic": 15,
+  "canc": 16,
+  "still": 0,
+  "ps": [
+   7,
+   4
+  ],
+  "stores": [
+   16,
+   7
+  ],
+  "online": 2236,
+  "unlic": 2236,
+  "need_usda": 96,
+  "need_state": 5,
+  "insptot": 217,
+  "chart": [
+   [
+    28,
+    8
+   ],
+   [
+    37,
+    7
+   ],
+   [
+    38,
+    6
+   ],
+   [
+    32,
+    3
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    22,
+    2
+   ]
+  ],
+  "gd": 1860,
+  "cb": 445
+ },
+ "Minnesota": {
+  "usda": 13,
+  "stateonly": 65,
+  "lic": 78,
+  "canc": 13,
+  "still": 3,
+  "ps": [
+   10,
+   4
+  ],
+  "stores": [
+   3,
+   2
+  ],
+  "online": 1102,
+  "unlic": 1070,
+  "need_usda": 38,
+  "need_state": 6,
+  "insptot": 121,
+  "chart": [
+   [
+    21,
+    1
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    27,
+    8
+   ],
+   [
+    16,
+    3
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    20,
+    1
+   ]
+  ],
+  "gd": 881,
+  "cb": 246
+ },
+ "Mississippi": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 5,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   3,
+   0
+  ],
+  "online": 691,
+  "unlic": 691,
+  "need_usda": 36,
+  "need_state": 0,
+  "insptot": 21,
+  "chart": [
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 546,
+  "cb": 155
+ },
+ "Missouri": {
+  "usda": 651,
+  "stateonly": 288,
+  "lic": 939,
+  "canc": 493,
+  "still": 55,
+  "ps": [
+   577,
+   267
+  ],
+  "stores": [
+   14,
+   6
+  ],
+  "online": 2384,
+  "unlic": 2026,
+  "need_usda": 76,
+  "need_state": 378,
+  "insptot": 5635,
+  "chart": [
+   [
+    903,
+    44
+   ],
+   [
+    1154,
+    56
+   ],
+   [
+    1028,
+    43
+   ],
+   [
+    839,
+    27
+   ],
+   [
+    818,
+    23
+   ],
+   [
+    646,
+    23
+   ]
+  ],
+  "gd": 1700,
+  "cb": 757
+ },
+ "Montana": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   3,
+   1
+  ],
+  "online": 470,
+  "unlic": 469,
+  "need_usda": 22,
+  "need_state": 0,
+  "insptot": 25,
+  "chart": [
+   [
+    3,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "gd": 423,
+  "cb": 56
+ },
+ "Nebraska": {
+  "usda": 26,
+  "stateonly": 153,
+  "lic": 179,
+  "canc": 22,
+  "still": 7,
+  "ps": [
+   9,
+   5
+  ],
+  "stores": [
+   4,
+   2
+  ],
+  "online": 370,
+  "unlic": 316,
+  "need_usda": 9,
+  "need_state": 24,
+  "insptot": 239,
+  "chart": [
+   [
+    43,
+    1
+   ],
+   [
+    49,
+    1
+   ],
+   [
+    51,
+    5
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    33,
+    0
+   ],
+   [
+    22,
+    1
+   ]
+  ],
+  "gd": 299,
+  "cb": 80
+ },
+ "Nevada": {
+  "usda": 3,
+  "stateonly": 0,
+  "lic": 3,
+  "canc": 4,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   16,
+   12
+  ],
+  "online": 468,
+  "unlic": 468,
+  "need_usda": 15,
+  "need_state": 0,
+  "insptot": 28,
+  "chart": [
+   [
+    5,
+    1
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "gd": 409,
+  "cb": 74
+ },
+ "New Hampshire": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   6,
+   2
+  ],
+  "online": 302,
+  "unlic": 302,
+  "need_usda": 8,
+  "need_state": 2,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 258,
+  "cb": 52
+ },
+ "New Jersey": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   24,
+   13
+  ],
+  "online": 666,
+  "unlic": 666,
+  "need_usda": 16,
+  "need_state": 0,
+  "insptot": 7,
+  "chart": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 533,
+  "cb": 153
+ },
+ "New Mexico": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 3,
+  "still": 0,
+  "ps": [
+   1,
+   1
+  ],
+  "stores": [
+   0,
+   0
+  ],
+  "online": 330,
+  "unlic": 330,
+  "need_usda": 9,
+  "need_state": 0,
+  "insptot": 20,
+  "chart": [
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "gd": 261,
+  "cb": 77
+ },
+ "New York": {
+  "usda": 22,
+  "stateonly": 103,
+  "lic": 125,
+  "canc": 41,
+  "still": 8,
+  "ps": [
+   1,
+   1
+  ],
+  "stores": [
+   5,
+   3
+  ],
+  "online": 1647,
+  "unlic": 1599,
+  "need_usda": 52,
+  "need_state": 4,
+  "insptot": 359,
+  "chart": [
+   [
+    55,
+    19
+   ],
+   [
+    68,
+    21
+   ],
+   [
+    47,
+    15
+   ],
+   [
+    76,
+    23
+   ],
+   [
+    45,
+    17
+   ],
+   [
+    31,
+    8
+   ]
+  ],
+  "gd": 1304,
+  "cb": 392
+ },
+ "North Carolina": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 2,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   19,
+   9
+  ],
+  "online": 2698,
+  "unlic": 2697,
+  "need_usda": 129,
+  "need_state": 0,
+  "insptot": 28,
+  "chart": [
+   [
+    5,
+    1
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 2055,
+  "cb": 740
+ },
+ "North Dakota": {
+  "usda": 1,
+  "stateonly": 0,
+  "lic": 1,
+  "canc": 4,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   5,
+   2
+  ],
+  "online": 111,
+  "unlic": 111,
+  "need_usda": 2,
+  "need_state": 0,
+  "insptot": 12,
+  "chart": [
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 96,
+  "cb": 15
+ },
+ "Ohio": {
+  "usda": 223,
+  "stateonly": 263,
+  "lic": 486,
+  "canc": 287,
+  "still": 98,
+  "ps": [
+   92,
+   55
+  ],
+  "stores": [
+   43,
+   24
+  ],
+  "online": 2578,
+  "unlic": 2398,
+  "need_usda": 100,
+  "need_state": 116,
+  "insptot": 1954,
+  "chart": [
+   [
+    276,
+    16
+   ],
+   [
+    256,
+    18
+   ],
+   [
+    337,
+    96
+   ],
+   [
+    251,
+    62
+   ],
+   [
+    292,
+    69
+   ],
+   [
+    263,
+    49
+   ]
+  ],
+  "gd": 1966,
+  "cb": 689
+ },
+ "Oklahoma": {
+  "usda": 73,
+  "stateonly": 89,
+  "lic": 162,
+  "canc": 129,
+  "still": 22,
+  "ps": [
+   83,
+   12
+  ],
+  "stores": [
+   6,
+   3
+  ],
+  "online": 1670,
+  "unlic": 1628,
+  "need_usda": 86,
+  "need_state": 27,
+  "insptot": 741,
+  "chart": [
+   [
+    132,
+    5
+   ],
+   [
+    163,
+    9
+   ],
+   [
+    137,
+    6
+   ],
+   [
+    97,
+    13
+   ],
+   [
+    85,
+    14
+   ],
+   [
+    75,
+    7
+   ]
+  ],
+  "gd": 1322,
+  "cb": 393
+ },
+ "Oregon": {
+  "usda": 3,
+  "stateonly": 0,
+  "lic": 3,
+  "canc": 6,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   3,
+   1
+  ],
+  "online": 1388,
+  "unlic": 1387,
+  "need_usda": 62,
+  "need_state": 0,
+  "insptot": 19,
+  "chart": [
+   [
+    2,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "gd": 1232,
+  "cb": 202
+ },
+ "Pennsylvania": {
+  "usda": 41,
+  "stateonly": 943,
+  "lic": 984,
+  "canc": 31,
+  "still": 14,
+  "ps": [
+   55,
+   8
+  ],
+  "stores": [
+   33,
+   13
+  ],
+  "online": 2138,
+  "unlic": 1862,
+  "need_usda": 33,
+  "need_state": 1,
+  "insptot": 500,
+  "chart": [
+   [
+    48,
+    3
+   ],
+   [
+    94,
+    16
+   ],
+   [
+    84,
+    16
+   ],
+   [
+    107,
+    21
+   ],
+   [
+    78,
+    9
+   ],
+   [
+    44,
+    4
+   ]
+  ],
+  "gd": 1616,
+  "cb": 573
+ },
+ "Rhode Island": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   5,
+   3
+  ],
+  "online": 137,
+  "unlic": 137,
+  "need_usda": 2,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 109,
+  "cb": 32
+ },
+ "South Carolina": {
+  "usda": 2,
+  "stateonly": 0,
+  "lic": 2,
+  "canc": 6,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   7,
+   2
+  ],
+  "online": 1464,
+  "unlic": 1463,
+  "need_usda": 55,
+  "need_state": 0,
+  "insptot": 22,
+  "chart": [
+   [
+    5,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "gd": 1104,
+  "cb": 406
+ },
+ "South Dakota": {
+  "usda": 19,
+  "stateonly": 1,
+  "lic": 20,
+  "canc": 20,
+  "still": 0,
+  "ps": [
+   7,
+   1
+  ],
+  "stores": [
+   7,
+   2
+  ],
+  "online": 210,
+  "unlic": 210,
+  "need_usda": 11,
+  "need_state": 0,
+  "insptot": 325,
+  "chart": [
+   [
+    50,
+    4
+   ],
+   [
+    66,
+    4
+   ],
+   [
+    49,
+    1
+   ],
+   [
+    48,
+    0
+   ],
+   [
+    48,
+    2
+   ],
+   [
+    38,
+    2
+   ]
+  ],
+  "gd": 170,
+  "cb": 47
+ },
+ "Tennessee": {
+  "usda": 3,
+  "stateonly": 0,
+  "lic": 3,
+  "canc": 4,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   14,
+   7
+  ],
+  "online": 2034,
+  "unlic": 2031,
+  "need_usda": 99,
+  "need_state": 0,
+  "insptot": 39,
+  "chart": [
+   [
+    8,
+    2
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "gd": 1640,
+  "cb": 437
+ },
+ "Texas": {
+  "usda": 21,
+  "stateonly": 121,
+  "lic": 142,
+  "canc": 32,
+  "still": 4,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   58,
+   19
+  ],
+  "online": 5993,
+  "unlic": 5894,
+  "need_usda": 246,
+  "need_state": 446,
+  "insptot": 215,
+  "chart": [
+   [
+    38,
+    3
+   ],
+   [
+    47,
+    2
+   ],
+   [
+    42,
+    14
+   ],
+   [
+    26,
+    2
+   ],
+   [
+    29,
+    4
+   ],
+   [
+    21,
+    4
+   ]
+  ],
+  "gd": 4915,
+  "cb": 1270
+ },
+ "Utah": {
+  "usda": 3,
+  "stateonly": 0,
+  "lic": 3,
+  "canc": 5,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   4,
+   4
+  ],
+  "online": 1298,
+  "unlic": 1294,
+  "need_usda": 98,
+  "need_state": 0,
+  "insptot": 18,
+  "chart": [
+   [
+    4,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "gd": 1228,
+  "cb": 88
+ },
+ "Vermont": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   0,
+   0
+  ],
+  "online": 146,
+  "unlic": 146,
+  "need_usda": 8,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 119,
+  "cb": 30
+ },
+ "Virginia": {
+  "usda": 4,
+  "stateonly": 0,
+  "lic": 4,
+  "canc": 7,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   16,
+   14
+  ],
+  "online": 1741,
+  "unlic": 1740,
+  "need_usda": 52,
+  "need_state": 0,
+  "insptot": 76,
+  "chart": [
+   [
+    8,
+    2
+   ],
+   [
+    12,
+    6
+   ],
+   [
+    25,
+    12
+   ],
+   [
+    11,
+    3
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "gd": 1348,
+  "cb": 452
+ },
+ "Washington": {
+  "usda": 3,
+  "stateonly": 0,
+  "lic": 3,
+  "canc": 6,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   3,
+   1
+  ],
+  "online": 2300,
+  "unlic": 2300,
+  "need_usda": 67,
+  "need_state": 0,
+  "insptot": 35,
+  "chart": [
+   [
+    7,
+    0
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "gd": 2001,
+  "cb": 377
+ },
+ "West Virginia": {
+  "usda": 2,
+  "stateonly": 0,
+  "lic": 2,
+  "canc": 1,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   2,
+   1
+  ],
+  "online": 395,
+  "unlic": 395,
+  "need_usda": 13,
+  "need_state": 0,
+  "insptot": 15,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "gd": 333,
+  "cb": 76
+ },
+ "Wisconsin": {
+  "usda": 74,
+  "stateonly": 138,
+  "lic": 212,
+  "canc": 83,
+  "still": 4,
+  "ps": [
+   67,
+   43
+  ],
+  "stores": [
+   11,
+   5
+  ],
+  "online": 1214,
+  "unlic": 1147,
+  "need_usda": 21,
+  "need_state": 157,
+  "insptot": 776,
+  "chart": [
+   [
+    92,
+    24
+   ],
+   [
+    129,
+    32
+   ],
+   [
+    134,
+    61
+   ],
+   [
+    143,
+    48
+   ],
+   [
+    119,
+    31
+   ],
+   [
+    104,
+    36
+   ]
+  ],
+  "gd": 935,
+  "cb": 307
+ },
+ "Wyoming": {
+  "usda": 0,
+  "stateonly": 0,
+  "lic": 0,
+  "canc": 0,
+  "still": 0,
+  "ps": [
+   0,
+   0
+  ],
+  "stores": [
+   2,
+   1
+  ],
+  "online": 226,
+  "unlic": 226,
+  "need_usda": 13,
+  "need_state": 0,
+  "insptot": 0,
+  "chart": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "gd": 196,
+  "cb": 32
+ }
+}
