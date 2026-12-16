@@ -1,0 +1,46 @@
+name: "State pages: monthly report"
+# Rebuilds all 50 state hub pages from Airtable and posts a change report as an issue.
+# Changes nothing on the website. To make the changes live, run "State pages: publish".
+on:
+  schedule:
+    - cron: "37 13 2 * *"   # 2nd of each month, 7:37 a.m. Central
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install rapidfuzz==3.9.7
+      - name: Pull Airtable
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python state_pages/fetch_airtable.py raw
+      - name: Rebuild pages (nothing goes live)
+        run: python state_pages/job.py raw out
+      - name: Build report
+        run: python state_pages/make_report.py out state_pages/last_published_stats.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: state-pages-report
+          path: |
+            out/State_Pages_Change_Report.csv
+            out/report.md
+            out/html/
+          retention-days: 60
+      - name: Post report as an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "" >> out/report.md
+          echo "Full CSV and page previews: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >> out/report.md
+          gh issue create --title "State pages change report, $(date +'%B %Y')" --body-file out/report.md
